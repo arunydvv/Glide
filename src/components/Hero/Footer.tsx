@@ -4,11 +4,11 @@ import Link from "next/link";
 import { motion } from "framer-motion";
 import {
     ArrowRight,
-    Github,
-    Instagram,
-    Linkedin,
+    // Github,
+    // Instagram,
+    // Linkedin,
     Send,
-    Twitter,
+    // Twitter,
 } from "lucide-react";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
@@ -34,10 +34,10 @@ const legalLinks = [
 ];
 
 const socialLinks = [
-    { label: "Instagram", href: "#", icon: Instagram },
-    { label: "Twitter", href: "#", icon: Twitter },
-    { label: "LinkedIn", href: "#", icon: Linkedin },
-    { label: "GitHub", href: "#", icon: Github },
+    { label: "Instagram", href: "#", icon: ArrowRight },
+    { label: "Twitter", href: "#", icon: ArrowRight },
+    { label: "LinkedIn", href: "#", icon: ArrowRight },
+    { label: "GitHub", href: "#", icon: ArrowRight },
 ];
 
 function Footer() {

@@ -4,7 +4,7 @@ import { SparklesPreview } from "@/components/Hero/Hero";
 import { InfiniteMovingCards } from "@/components/Hero/InfiniteCards";
 import Navbar from "@/components/Hero/Navbar";
 import { DarkPricing } from "@/components/Hero/Pricing";
-import { testimonials } from "./Constants/statics";
+import { testimonials } from "../components/Constants/statics";
 import Features from "@/components/Hero/Features";
 import HowItWorks from "@/components/Hero/HowItWorks";
 import FAQ from "@/components/Hero/Faqs";
