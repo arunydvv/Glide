@@ -1,4 +1,4 @@
-"use client"
+"use client";
 
 import * as React from "react"
 import Link from "next/link"
@@ -28,10 +28,8 @@ export function HeroSection() {
   }, [prefersReducedMotion])
 
   return (
-    <section
-      className="relative overflow-hidden pb-20 pt-40 md:pb-28 md:pt-48"
-    >
-      {/* ---- Full-bleed background image (placeholder — swap the src) ---- */}
+    <section className="relative overflow-hidden pb-20 pt-40 md:pb-28 md:pt-48">
+      {/* ---- Full-bleed background image ---- */}
       <div aria-hidden="true" className="absolute inset-0 -z-20">
         <Image
           src="/hero_image.jpg"
@@ -40,14 +38,14 @@ export function HeroSection() {
           priority
           className="object-cover"
         />
-        {/* Overlay keeps the existing text/card fully legible over any photo */}
-        <div className="absolute inset-0 " />
+        {/* Dark gradient overlay — keeps white text legible over any part of the photo */}
+        <div className="absolute inset-0 bg-gradient-to-b from-black/50 via-black/35 to-black/55" />
       </div>
 
       {/* Existing radial glow, kept as an extra depth layer above the photo */}
       <div
         aria-hidden="true"
-        className="pointer-events-none absolute inset-x-0 top-24 -z-10 mx-auto h-[420px] max-w-3xl bg-[radial-gradient(closest-side,rgba(79,70,229,0.16),transparent)] blur-2xl"
+        className="pointer-events-none absolute inset-x-0 top-24 -z-10 mx-auto h-[420px] max-w-3xl bg-[radial-gradient(closest-side,rgba(79,70,229,0.25),transparent)] blur-2xl"
       />
 
       <div className="mx-auto grid max-w-7xl grid-cols-1 items-center gap-16 px-6 md:grid-cols-[1fr_1.1fr] md:gap-12 md:px-12">
@@ -56,16 +54,17 @@ export function HeroSection() {
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.5, ease: [0.16, 1, 0.3, 1] }}
         >
-          <span className="inline-flex items-center gap-1.5 rounded-full border border-border bg-muted px-3 py-1 text-xs font-medium uppercase tracking-wide text-muted-foreground">
-            <Sparkles className="h-3.5 w-3.5 text-[#4F46E5]" />
+          <span className="inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-white/10 px-3 py-1 text-xs font-medium uppercase tracking-wide text-white/90 backdrop-blur-sm">
+            <Sparkles className="h-3.5 w-3.5 text-white" />
             AI Instagram automation
           </span>
-
-          <h1 className="mt-6 text-4xl font-semibold leading-[1.05] tracking-tight text-foreground md:text-6xl">
-            Every Instagram conversation, closed by AI.
+          <h1 className="mt-6 text-4xl font-semibold leading-[1.05] tracking-tight text-white md:text-6xl">
+            Engage smarter,
+            <br />
+            Not harder.
           </h1>
 
-          <p className="mt-6 max-w-lg text-lg leading-relaxed text-muted-foreground md:text-xl">
+          <p className="mt-6 max-w-lg text-lg leading-relaxed text-white/80 md:text-xl">
             Glide replies to comments and DMs, qualifies leads, and hands you
             the ones ready to buy — before your team even opens the inbox.
           </p>
@@ -74,12 +73,17 @@ export function HeroSection() {
             <Button asChild size="lg">
               <Link href="/signup">Start free trial</Link>
             </Button>
-            <Button asChild size="lg" variant="outline">
+            <Button
+              asChild
+              size="lg"
+              variant="outline"
+              className="border-white/30 bg-white/5 text-white hover:bg-white/10"
+            >
               <Link href="#demo">See how it works</Link>
             </Button>
           </div>
 
-          <p className="mt-4 text-sm text-muted-foreground">
+          <p className="mt-4 text-sm text-white/60">
             Free 14-day trial &middot; No credit card required
           </p>
         </motion.div>

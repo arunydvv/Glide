@@ -44,12 +44,6 @@
 *::after {
   box-sizing: border-box;
 }
-@font-face {
-  font-family: 'Satoshi';
-  src: url('/SATOSHI-VARIABLE.ttf') format('truetype');
-  font-weight: normal;
-  font-style: normal;
-}
 *::-webkit-scrollbar {
   display: none !important;
 }

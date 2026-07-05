@@ -3,6 +3,7 @@
 import { AIFeaturesSection } from '@/components/Claude/AIFeaturesSection';
 import { AnalyticsPreviewSection } from '@/components/Claude/AnalyticsPreviewSection';
 import { AutomationBuilderPreviewSection } from '@/components/Claude/AutomationBuilderPreviewSection';
+import { FAQSection } from '@/components/Claude/FAQSection';
 // import { SparklesPreview } from "@/components/Hero/Hero";
 // import { InfiniteMovingCards } from "@/components/Hero/InfiniteCards";
 // import Navbar from "@/components/Hero/Navbar";
@@ -50,26 +51,37 @@ import { AutomationBuilderPreviewSection } from '@/components/Claude/AutomationB
 
 
 import { FeatureShowcaseSection } from '@/components/Claude/FeatureShowcaseSection'
+import { FinalCTASection } from '@/components/Claude/FinalCTASection';
 import {HeroSection}  from '@/components/Claude/HeroSection'
 
 import { ProblemSolutionSection } from '@/components/Claude/ProblemSolutionSection'
 import { SiteNavbar } from '@/components/Claude/SiteNavbar'
+// import { testimonials } from "../components/Constants/statics";
 import { TestimonialsSection } from '@/components/Claude/TestimonialsSection';
 import { TrustedBySection } from '@/components/Claude/TrustedBySection'
+import FAQ from '@/components/Hero/Faqs';
+import { InfiniteMovingCards } from '@/components/Hero/InfiniteCards';
+import { PricingSection } from '@/components/PricingSection';
 import React from 'react'
 
 const page = () => {
   return (
     <>
-      <SiteNavbar/>
-      <HeroSection/>
-      <TrustedBySection/>
-      <ProblemSolutionSection />
-      <FeatureShowcaseSection/>
-      <AutomationBuilderPreviewSection />
-      <AIFeaturesSection />
-      <AnalyticsPreviewSection />
-      <TestimonialsSection/>
+      <SiteNavbar />
+      <main>
+        <HeroSection />
+        <TrustedBySection />
+        <ProblemSolutionSection />
+        <FeatureShowcaseSection />
+        <AutomationBuilderPreviewSection />
+        <AIFeaturesSection />
+        <AnalyticsPreviewSection />
+        <TestimonialsSection />
+        <PricingSection />
+        <FAQSection />
+        <FinalCTASection />
+      </main>
+    
     </>
   )
 }

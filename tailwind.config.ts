@@ -19,9 +19,9 @@ const config = {
     },
     extend: {
       fontFamily: {
-        display: ["var(--font-display)", "sans-serif"],
-        body: ["var(--font-body)", "sans-serif"],
-        mono: ["var(--font-mono)", "monospace"],
+        mono: ['var(--font-jetbrains-mono)'],
+        heading: ['var(--font-space-grotesk)'],
+        sans: ['var(--font-general-sans)'],
       },
       colors: {
         border: 'hsl(var(--border))',
