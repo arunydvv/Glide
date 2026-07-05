@@ -1,8 +1,10 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
+import { bricolage, inter, spaceMono } from "./font"
 import "./globals.css";
 import { ThemeProvider } from "@/components/providers/theme-provider";
 import { ClerkProvider, Show, SignInButton, SignUpButton, UserButton } from '@clerk/nextjs'
+import { Toaster } from "sonner";
 
 
 const geistSans = Geist({
@@ -27,9 +29,12 @@ export default function RootLayout({
 }>) {
   return (
     <ClerkProvider>
-      <html lang="en" suppressHydrationWarning>
+      <html
+        lang="en" suppressHydrationWarning
+        className={`${bricolage.variable} ${inter.variable} ${spaceMono.variable}`}
+      >
         <head />
-        <body>
+        <body className="font-body">
 
           <ThemeProvider
             attribute="class"
@@ -38,6 +43,7 @@ export default function RootLayout({
             disableTransitionOnChange
           >
             {children}
+            <Toaster richColors position="top-right" />
           </ThemeProvider>
 
 
