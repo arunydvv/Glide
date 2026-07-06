@@ -5,9 +5,9 @@ import Link from "next/link"
 import { Menu } from "lucide-react"
 
 import { Button } from "@/components/ui/button"
-import { Sheet, SheetContent, SheetTrigger } from "../ui/sheet"
+import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet"
 import { cn } from "@/lib/utils"
-
+import { useNavTheme } from "@/lib/use-nav-theme"
 
 const NAV_LINKS = [
     { label: "Product", href: "/features" },
@@ -16,9 +16,13 @@ const NAV_LINKS = [
     { label: "Resources", href: "/blog" },
 ] as const
 
+const NAV_HEIGHT = 72
+
 export function SiteNavbar() {
     const [isScrolled, setIsScrolled] = React.useState(false)
     const [isMobileMenuOpen, setIsMobileMenuOpen] = React.useState(false)
+    const theme = useNavTheme(NAV_HEIGHT)
+    const isDark = theme === "dark"
 
     React.useEffect(() => {
         const handleScroll = () => setIsScrolled(window.scrollY > 8)
@@ -31,18 +35,26 @@ export function SiteNavbar() {
         <header className="fixed inset-x-0 top-0 z-50 flex justify-center px-4">
             <div
                 className={cn(
-                    "flex w-full items-center justify-between transition-all duration-300 ease-out",
+                    "flex w-full items-center justify-between transition-[background-color,border-color,box-shadow,max-width,margin,padding] duration-300 ease-out",
                     isScrolled
-                        ? "mt-3 max-w-5xl rounded-2xl border border-border bg-background/80 px-4 py-2.5 shadow-sm backdrop-blur-md"
-                        : "mt-0 max-w-7xl border border-transparent bg-transparent px-6 py-5"
+                        ? "mt-3 max-w-5xl rounded-2xl border px-4 py-2.5 shadow-sm backdrop-blur-md"
+                        : "mt-0 max-w-7xl border border-transparent px-6 py-5",
+                    isScrolled &&
+                    (isDark
+                        ? "border-white/10 bg-white/10"
+                        : "border-border bg-background/80"),
+                    !isScrolled && "bg-transparent"
                 )}
             >
                 <Link
                     href="/"
-                    className="flex items-center gap-2 text-foreground"
+                    className={cn(
+                        "flex items-center gap-2 transition-colors duration-300",
+                        isDark ? "text-white" : "text-foreground"
+                    )}
                     aria-label="Glide home"
                 >
-                    <GlideLogomark className="h-6 w-6" />
+                    <GlideLogomark className="h-6 w-6" isDark={isDark} />
                     <span className="text-base font-semibold tracking-tight">
                         Glide
                     </span>
@@ -56,7 +68,12 @@ export function SiteNavbar() {
                         <Link
                             key={link.label}
                             href={link.href}
-                            className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                            className={cn(
+                                "text-sm font-medium transition-colors duration-300",
+                                isDark
+                                    ? "text-white/70 hover:text-white"
+                                    : "text-muted-foreground hover:text-foreground"
+                            )}
                         >
                             {link.label}
                         </Link>
@@ -66,7 +83,12 @@ export function SiteNavbar() {
                 <div className="hidden items-center gap-3 md:flex">
                     <Link
                         href="/login"
-                        className="text-sm font-medium text-muted-foreground transition-colors hover:text-foreground"
+                        className={cn(
+                            "text-sm font-medium transition-colors duration-300",
+                            isDark
+                                ? "text-white/70 hover:text-white"
+                                : "text-muted-foreground hover:text-foreground"
+                        )}
                     >
                         Log in
                     </Link>
@@ -82,7 +104,10 @@ export function SiteNavbar() {
                                 variant="ghost"
                                 size="icon"
                                 aria-label="Open menu"
-                                className="shrink-0"
+                                className={cn(
+                                    "shrink-0",
+                                    isDark && "text-white hover:bg-white/10 hover:text-white"
+                                )}
                             >
                                 <Menu className="h-5 w-5" />
                             </Button>
@@ -112,7 +137,9 @@ export function SiteNavbar() {
                                     Log in
                                 </Link>
                                 <Button asChild size="lg">
-                                    <Link href="/signup" onClick={() => setIsMobileMenuOpen(false)}>
+                                    <Link href="/signup"
+                                        className="text-muted-foreground"
+                                        onClick={() => setIsMobileMenuOpen(false)}>
                                         Start free trial
                                     </Link>
                                 </Button>
@@ -125,7 +152,13 @@ export function SiteNavbar() {
     )
 }
 
-function GlideLogomark({ className }: { className?: string }) {
+function GlideLogomark({
+    className,
+    isDark,
+}: {
+    className?: string
+    isDark?: boolean
+}) {
     return (
         <svg
             viewBox="0 0 24 24"
@@ -141,9 +174,10 @@ function GlideLogomark({ className }: { className?: string }) {
             />
             <path
                 d="M20 9.5C20 14.1944 16.1944 18 11.5 18C8.5 18 6 16.5 4.5 14"
-                stroke="#4F46E5"
+                stroke={isDark ? "#A5B4FC" : "#4F46E5"}
                 strokeWidth="2"
                 strokeLinecap="round"
+                className="transition-colors duration-300"
             />
         </svg>
     )

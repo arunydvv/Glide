@@ -28,7 +28,9 @@ export function HeroSection() {
   }, [prefersReducedMotion])
 
   return (
-    <section className="relative overflow-hidden pb-20 pt-40 md:pb-28 md:pt-48">
+    <section
+      data-nav-theme="dark"
+      className="relative overflow-hidden pb-20  pt-30 md:pb-28 md:pt-40  ">
       {/* ---- Full-bleed background image ---- */}
       <div aria-hidden="true" className="absolute inset-0 -z-20">
         <Image
@@ -58,7 +60,7 @@ export function HeroSection() {
             <Sparkles className="h-3.5 w-3.5 text-white" />
             AI Instagram automation
           </span>
-          <h1 className="mt-6 text-4xl font-semibold leading-[1.05] tracking-tight text-white md:text-6xl">
+          <h1 className="mt-6 text-4xl  font-heading font-bold leading-[1.05] tracking-tight text-white md:text-6xl">
             Engage smarter,
             <br />
             Not harder.
@@ -94,21 +96,21 @@ export function HeroSection() {
           transition={{ duration: 0.6, delay: 0.15, ease: [0.16, 1, 0.3, 1] }}
           className="relative mx-auto w-full max-w-md"
         >
-          <div className="overflow-hidden rounded-2xl border border-border bg-card shadow-lg">
+          <div className="overflow-hidden rounded-2xl border  border-white bg-card shadow-lg">
             <div className="flex items-center gap-3 border-b border-border px-5 py-4">
               <div className="h-8 w-8 rounded-full bg-muted" />
               <div>
-                <p className="text-sm font-medium text-foreground">
+                <p className="text-sm font-medium text-white">
                   @studio.northline
                 </p>
-                <p className="text-xs text-muted-foreground">
+                <p className="text-xs text-white/60">
                   Instagram &middot; DM
                 </p>
               </div>
             </div>
 
             <div className="flex min-h-[220px] flex-col justify-end gap-3 px-5 py-6">
-              <div className="max-w-[75%] self-start rounded-2xl rounded-bl-sm bg-muted px-4 py-2.5 text-sm text-foreground">
+              <div className="max-w-[75%] self-start rounded-2xl rounded-bl-sm bg-muted px-4 py-2.5 bg-white text-sm text-foreground">
                 Hey! Do you ship the ceramic set internationally?
               </div>
 

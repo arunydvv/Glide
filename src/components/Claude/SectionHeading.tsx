@@ -36,7 +36,7 @@ export function SectionHeading({
         </span>
       )}
 
-      <h2 className="max-w-2xl text-3xl font-semibold leading-tight tracking-tight text-foreground md:text-4xl">
+      <h2 className="max-w-2xl text-3xl font-bold font-heading leading-tight tracking-tight text-foreground md:text-4xl">
         {title}
       </h2>
 

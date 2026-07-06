@@ -1,4 +1,4 @@
-import { JetBrains_Mono, Space_Grotesk } from 'next/font/google';
+import { Bevan, JetBrains_Mono } from 'next/font/google';
 import localFont from 'next/font/local';
 
 // Google Fonts — easy, built-in
@@ -9,16 +9,15 @@ export const jetbrainsMono = JetBrains_Mono({
     display: 'swap',
 });
 
-export const spaceGrotesk = Space_Grotesk({
+// Bevan
+export const bevan = Bevan({
     subsets: ['latin'],
-    weight: ['400', '500', '700'],
-    variable: '--font-space-grotesk',
+    weight: '400', // Bevan only has one weight
+    variable: '--font-bevan',
     display: 'swap',
 });
 
-// General Sans — not on Google Fonts, so it's a local font
-// Download the .woff2 files from https://www.fontshare.com/fonts/general-sans
-// and place them in /public/fonts/
+// General Sans — local font
 export const generalSans = localFont({
     src: '../public/fonts/GeneralSans-Regular.woff2',
     weight: '400',

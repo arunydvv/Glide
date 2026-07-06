@@ -1,6 +1,6 @@
 import type { Metadata } from "next"
 import { Inter } from "next/font/google"
-import { jetbrainsMono, spaceGrotesk, generalSans } from '@/font';
+import { jetbrainsMono, bevan, generalSans } from '@/font';
 
 import "./globals.css"
 
@@ -22,7 +22,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${jetbrainsMono.variable} ${spaceGrotesk.variable} ${generalSans.variable}`} >
+    <html lang="en" className={`${jetbrainsMono.variable} ${bevan.variable} ${generalSans.variable}`} >
       <body className="antialiased">{children}</body>
     </html>
   )

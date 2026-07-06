@@ -32,7 +32,9 @@ const itemVariants = {
 
 export function ProblemSolutionSection() {
   return (
-    <section className="py-24 md:py-32">
+    <section className="py-24 md:py-32"
+      data-nav-theme="light"
+    >
       <div className="mx-auto max-w-7xl px-6 md:px-12">
         <SectionHeading
           icon={<AlertCircle className="h-5 w-5" />}

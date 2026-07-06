@@ -20,7 +20,7 @@ const config = {
     extend: {
       fontFamily: {
         mono: ['var(--font-jetbrains-mono)'],
-        heading: ['var(--font-space-grotesk)'],
+        heading: ['var(--font-bevan)'],
         sans: ['var(--font-general-sans)'],
       },
       colors: {
