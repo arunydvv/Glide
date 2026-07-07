@@ -55,6 +55,7 @@ import { FinalCTASection } from '@/components/Claude/FinalCTASection';
 import {HeroSection}  from '@/components/Claude/HeroSection'
 
 import { ProblemSolutionSection } from '@/components/Claude/ProblemSolutionSection'
+import { SiteFooter } from '@/components/Claude/SiteFooter';
 import { SiteNavbar } from '@/components/Claude/SiteNavbar'
 // import { testimonials } from "../components/Constants/statics";
 import { TestimonialsSection } from '@/components/Claude/TestimonialsSection';
@@ -80,6 +81,7 @@ const page = () => {
         <PricingSection />
         <FAQSection />
         <FinalCTASection />
+        <SiteFooter/>
       </main>
     
     </>

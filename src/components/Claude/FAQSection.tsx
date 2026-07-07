@@ -55,7 +55,9 @@ export function FAQSection() {
   const [openId, setOpenId] = React.useState<string | null>(FAQ_ITEMS[0].id)
 
   return (
-    <section className="bg-[#0A0A0C] py-24 md:py-32">
+    <section
+      data-nav-theme="light"
+      className="bg-[#0A0A0C] py-24 md:py-32">
       <div className="mx-auto max-w-3xl px-6 md:px-12">
         <div className="flex flex-col items-center gap-4 text-center">
           <div className="flex h-11 w-11 items-center justify-center rounded-xl bg-white/10 text-white">
