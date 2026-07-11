@@ -19,9 +19,9 @@ const config = {
     },
     extend: {
       fontFamily: {
-        mono: ['var(--font-jetbrains-mono)'],
-        heading: ['var(--font-bevan)'],
-        sans: ['var(--font-general-sans)'],
+        mono: ['var(--font-jetbrains-mono)', 'monospace'],
+        heading: ['var(--font-bevan)', 'serif'],
+        sans: ['var(--font-general-sans)', 'sans-serif'],
       },
       colors: {
         border: 'hsl(var(--border))',

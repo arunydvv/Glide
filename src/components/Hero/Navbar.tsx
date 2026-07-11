@@ -1,7 +1,7 @@
 "use client";
 import { MenuIcon } from "lucide-react";
 import Link from "next/link";
-import { ModeToggle } from "../Global/ModeToggle";
+import { ModeToggle } from "../Global/Mode/ModeToggle";
 
 // TODO: wire up real auth state
 const isLoggedIn = true;

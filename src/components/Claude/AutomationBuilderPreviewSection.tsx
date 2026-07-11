@@ -57,7 +57,7 @@ export function AutomationBuilderPreviewSection() {
 
         <div className="mt-8 flex justify-center">
           <Button asChild size="lg">
-            <Link href="/signup">Build your first automation free</Link>
+            <Link href="/sign-up">Build your first automation free</Link>
           </Button>
         </div>
       </div>

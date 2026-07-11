@@ -30,7 +30,7 @@ export function FinalCTASection() {
 
         <div className="mt-9 flex flex-col gap-3 sm:flex-row sm:items-center">
           <Button asChild size="lg">
-            <Link href="/signup">Start free trial</Link>
+            <Link href="/sign-up">Start free trial</Link>
           </Button>
           <Button asChild size="lg" variant="outline">
             <Link href="/contact">Talk to sales</Link>

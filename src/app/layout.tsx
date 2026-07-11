@@ -1,19 +1,11 @@
 import type { Metadata } from "next"
-import { Inter } from "next/font/google"
 import { jetbrainsMono, bevan, generalSans } from '@/font';
-
 import "./globals.css"
 
-const inter = Inter({
-  subsets: ["latin"],
-  variable: "--font-sans",
-  display: "swap",
-})
-
 export const metadata: Metadata = {
-  title: "Glide \u2014 AI-powered Instagram automation",
+  title: "Glide — AI-powered Instagram automation",
   description:
-    "Glide automates Instagram conversations, captures leads, and closes sales with AI \u2014 built for agencies, coaches, and ecommerce brands.",
+    "Glide automates Instagram conversations, captures leads, and closes sales with AI — built for agencies, coaches, and ecommerce brands.",
 }
 
 export default function RootLayout({
@@ -22,7 +14,7 @@ export default function RootLayout({
   children: React.ReactNode
 }) {
   return (
-    <html lang="en" className={`${jetbrainsMono.variable} ${bevan.variable} ${generalSans.variable}`} >
+    <html lang="en" className={`${jetbrainsMono.variable} ${bevan.variable} ${generalSans.variable}`}>
       <body className="antialiased">{children}</body>
     </html>
   )

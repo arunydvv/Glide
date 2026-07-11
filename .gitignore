@@ -44,3 +44,8 @@ next-env.d.ts
 /.clerk/
 
 /src/generated/prisma
+
+/src/generated/prisma
+
+
+.vscode/

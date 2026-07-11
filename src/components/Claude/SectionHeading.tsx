@@ -43,7 +43,7 @@ export function SectionHeading({
       {subtitle && (
         <p
           className={cn(
-            "text-lg leading-relaxed text-muted-foreground",
+            "text-lg  leading-relaxed text-muted-foreground",
             align === "center" ? "max-w-xl" : "max-w-md"
           )}
         >

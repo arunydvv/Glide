@@ -57,7 +57,7 @@ export function FeatureShowcaseSection() {
   const [activeIndex, setActiveIndex] = React.useState(0)
 
   return (
-    <section className="py-24 md:py-32">
+    <section className="py-24 md:py-32 bg-[#EEE2DC]">
       <div className="mx-auto max-w-7xl px-6 md:px-12">
         <div className="grid grid-cols-1 gap-16 md:grid-cols-[auto_1fr]">
           {/* Progress rail — desktop only */}

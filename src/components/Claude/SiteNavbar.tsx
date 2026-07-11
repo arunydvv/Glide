@@ -93,7 +93,7 @@ export function SiteNavbar() {
                         Log in
                     </Link>
                     <Button asChild size="sm">
-                        <Link href="/signup">Start free trial</Link>
+                        <Link href="/sign-up">Start free trial</Link>
                     </Button>
                 </div>
 
@@ -137,8 +137,8 @@ export function SiteNavbar() {
                                     Log in
                                 </Link>
                                 <Button asChild size="lg">
-                                    <Link href="/signup"
-                                        className="text-muted-foreground"
+                                    <Link href="/sign-up"
+                                        className=" text-muted-foreground"
                                         onClick={() => setIsMobileMenuOpen(false)}>
                                         Start free trial
                                     </Link>

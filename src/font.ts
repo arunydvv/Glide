@@ -1,3 +1,5 @@
+//font.ts
+
 import { Bevan, JetBrains_Mono } from 'next/font/google';
 import localFont from 'next/font/local';
 
@@ -12,7 +14,7 @@ export const jetbrainsMono = JetBrains_Mono({
 // Bevan
 export const bevan = Bevan({
     subsets: ['latin'],
-    weight: '400', // Bevan only has one weight
+    weight: '400',
     variable: '--font-bevan',
     display: 'swap',
 });

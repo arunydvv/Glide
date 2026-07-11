@@ -39,7 +39,7 @@ const SUPPORTING_CARDS: AICard[] = [
 
 export function AIFeaturesSection() {
   return (
-    <section className="py-24 md:py-32">
+    <section className="py-24 md:py-32 bg-[#]">
       <div className="mx-auto max-w-7xl px-6 md:px-12">
         <SectionHeading
           icon={<Sparkles className="h-5 w-5" />}

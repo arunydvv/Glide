@@ -1,1 +1,0 @@
-export type DemoStep = "idle" | "typing" | "replied" | "tagged"
