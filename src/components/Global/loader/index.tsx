@@ -1,5 +1,6 @@
 import { cn } from '@/lib/utils'
 import React from 'react'
+import { Spinner } from './Spinner'
 
 
 type Props = {
@@ -10,11 +11,14 @@ type Props = {
 }
 
 
-const index = ({state, children, className, color} : Props) => {
-  return state ? (<div className={cn(className)}>
-    
+const Loader = ({state, children, className, color} : Props) => {
+  return state ? (
+    <div className={cn(className)}>
+    <Spinner color = {color} />
 
-  </div>) : (<div></div>)
+    </div>)
+    : 
+    (children)
 }
 
-export default index
+export default Loader

@@ -60,10 +60,12 @@ import { SiteNavbar } from '@/components/Claude/SiteNavbar'
 // import { testimonials } from "../components/Constants/statics";
 import { TestimonialsSection } from '@/components/Claude/TestimonialsSection';
 import { TrustedBySection } from '@/components/Claude/TrustedBySection'
-import FAQ from '@/components/Hero/Faqs';
 import { InfiniteMovingCards } from '@/components/Hero/InfiniteCards';
+import {DarkPricing}  from '@/components/Hero/Pricing';
 import { PricingSection } from '@/components/PricingSection';
+import { testimonials } from '@/Constants/statics';
 import React from 'react'
+
 
 const page = () => {
   return (
@@ -73,11 +75,18 @@ const page = () => {
         <HeroSection />
         {/* <TrustedBySection /> */}
         <ProblemSolutionSection />
+        <DarkPricing />
         <FeatureShowcaseSection />
         <AutomationBuilderPreviewSection />
         <AIFeaturesSection />
         <AnalyticsPreviewSection />
         <TestimonialsSection />
+        <InfiniteMovingCards
+          className="md:my-[12rem] mt-[10px]"
+          items={testimonials}
+          direction="right"
+          speed="slow"
+        />
         <PricingSection />
         <FAQSection />
         <FinalCTASection />

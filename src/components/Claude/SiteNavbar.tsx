@@ -55,7 +55,7 @@ export function SiteNavbar() {
                     aria-label="Glide home"
                 >
                     <GlideLogomark className="h-6 w-6" isDark={isDark} />
-                    <span className="text-base font-semibold tracking-tight">
+                    <span className="text-base  font-bold tracking-tight">
                         Glide
                     </span>
                 </Link>
